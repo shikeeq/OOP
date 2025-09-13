@@ -1,0 +1,1 @@
+This C++ program generates and prints a calendar for a given year. You can specify how many months you want to display per row. The calendar layout includes the days of the week and properly handles leap years.
